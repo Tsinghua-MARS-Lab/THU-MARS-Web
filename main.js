@@ -966,10 +966,22 @@ const main = {
 
   publications: [
     {
+      title: 'HER: Human–Environment Reconstruction via Visual Geometry-Mediated Reasoning',
+      publisher: 'ICLR 2027',
+      authors: 'Xiangting Meng, Zicheng Zhang, Yiang Ju, Ziwen Zhuang, Ke Wu, Yue Xu, Laurent Kneip, Yuexin Ma, Hang Zhao',
+      paper_link: 'https://openreview.net/forum?id=naJLzg12fp',
+    },
+    {
       title: 'EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning',
-      publisher: 'arXiv:2610.18790',
+      publisher: 'ICLR 2027',
       authors: 'Haodong Yang, Runhan Huang, Bowen Zhang, Iofai Lei, Zunzhe Zhang, Xiangcheng Zhang, Shaoting Zhu, Linzhan Mou, Yicheng Liu, Hang Zhao',
       paper_link: 'https://arxiv.org/abs/2610.18790',
+    },
+    {
+      title: 'OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining',
+      publisher: 'ICLR 2027',
+      authors: 'Yuran Wang, Siqiao Huang, Mingleyang Li, et al.',
+      paper_link: 'https://arxiv.org/abs/2609.07398',
     },
     {
       title: 'WB-WAM: Heterogeneous Body-Hand Pre-training for Humanoid Loco-Manipulation',
@@ -996,10 +1008,10 @@ const main = {
       paper_link: 'https://arxiv.org/abs/2609.26872',
     },
     {
-      title: 'OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining',
-      publisher: 'Technical Report 2026',
-      authors: 'Yuran Wang, Siqiao Huang, Mingleyang Li, et al.',
-      paper_link: 'https://arxiv.org/abs/2609.07398',
+      title: 'Sparse Weight Decomposition for Efficient Circuit Extraction',
+      publisher: 'arXiv:2608.03913',
+      authors: 'Chuanhao Yan, Xuhan Huang, Yawen Duan, Zhenfei Yin, Hang Zhao, Bryan Dai, Jie Fu',
+      paper_link: 'https://arxiv.org/abs/2608.03913',
     },
     {
       title: 'SLAMFormer-∞: Infinite SLAM Transformer for Unbounded Frontend and Backend Processing',
