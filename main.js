@@ -60,12 +60,12 @@ const main = {
       content: 'Tianyuan Yuan is a PhD student starting from 2022. He is interested in computer vision and autonomous driving.',
       image: 'yuantianyuan.jpg',
     },
-    {
-      name: 'Xiaoyu Tian 田晓宇',
-      website: '',
-      content: 'Xiaoyu Tian is a PhD student starting from 2023. He is interested in computer vision and autonomous driving.',
-      image: 'kenan.jpeg',
-    },
+    // {
+    //   name: 'Xiaoyu Tian 田晓宇',
+    //   website: '',
+    //   content: 'Xiaoyu Tian is a PhD student starting from 2023. He is interested in computer vision and autonomous driving.',
+    //   image: 'kenan.jpeg',
+    // },
     {
       name: 'Yicheng Liu 刘毅成',
       website: 'https://scholar.google.com/citations?user=vRmsgQUAAAAJ&hl',
@@ -131,6 +131,30 @@ const main = {
       website: 'https://wczheng.github.io/',
       content: 'Weicheng Zheng is a PhD student starting from 2026. He is interested in multimodal learning and autonomous driving.',
       image: 'weichengzheng.jpg',
+    },
+    {
+      name: 'Junlin Xie',
+      website: '',
+      content: 'Junlin Xie is a co-advised PhD student starting from 2026, working on robot learning.',
+      image: 'kenan.jpeg',
+    },
+    {
+      name: 'Ke Yang',
+      website: '',
+      content: 'Ke Yang is a co-advised PhD student starting from 2026, working on robot learning.',
+      image: 'kenan.jpeg',
+    },
+    {
+      name: 'Yuxuan Ma',
+      website: '',
+      content: 'Yuxuan Ma is a co-advised PhD student starting from 2026, working on robot learning.',
+      image: 'kenan.jpeg',
+    },
+    {
+      name: 'Shengzhen Huang',
+      website: '',
+      content: 'Shengzhen Huang is a co-advised PhD student starting from 2026, working on robot learning.',
+      image: 'kenan.jpeg',
     },
     {
       name: 'Min-Ju Lee 李旻儒',
