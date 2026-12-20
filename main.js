@@ -30,7 +30,7 @@ const main = {
       image: 'robotics.png'
     },
     {
-      title: 'Novel Sensors',
+      title: 'Sensors',
       content: 'We devise novel sensors together with AI models to enable brand-new perception applications.',
       image: 'sensors.png'
     },
