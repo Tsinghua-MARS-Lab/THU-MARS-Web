@@ -434,6 +434,16 @@ const main = {
       ],
     },
     {
+      title: 'G0.7: Scaling Up a Fast World Action Model with Long Context',
+      publisher: 'Technical Report 2026',
+      authors: 'Galaxea Team',
+      description: '"A generalist world action model with up to five minutes of context and real-time closed-loop control."',
+      paper_link: 'https://arxiv.org/abs/2611.31822',
+      project_link: 'https://www.galaxea-ai.com/en/model-g07.html',
+      image: 'g07_teaser.jpg',
+      extra_link: [],
+    },
+    {
       title: 'G0.5: One Autoregressive Stream for Reasoning and Action',
       publisher: 'Technical Report 2026',
       authors: 'Galaxea Team',
