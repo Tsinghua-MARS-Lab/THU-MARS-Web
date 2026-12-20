@@ -133,25 +133,25 @@ const main = {
       image: 'weichengzheng.jpg',
     },
     {
-      name: 'Junlin Xie',
+      name: 'Junlin Xie 谢浚霖',
       website: '',
       content: 'Junlin Xie is a co-advised PhD student starting from 2026, working on robot learning.',
       image: 'kenan.jpeg',
     },
     {
-      name: 'Ke Yang',
+      name: 'Ke Yang 杨可',
       website: '',
       content: 'Ke Yang is a co-advised PhD student starting from 2026, working on robot learning.',
       image: 'kenan.jpeg',
     },
     {
-      name: 'Yuxuan Ma',
+      name: 'Yuxuan Ma 马宇轩',
       website: '',
       content: 'Yuxuan Ma is a co-advised PhD student starting from 2026, working on robot learning.',
       image: 'kenan.jpeg',
     },
     {
-      name: 'Shengzhen Huang',
+      name: 'Shengzhen Huang 黄晟真',
       website: '',
       content: 'Shengzhen Huang is a co-advised PhD student starting from 2026, working on robot learning.',
       image: 'kenan.jpeg',
@@ -184,7 +184,7 @@ const main = {
       image: 'qiaosun.png',
     },
     {
-      name: 'Hongyu Zhao',
+      name: 'Hongyu Zhao 赵宏宇',
       website: '',
       content: 'Hongyu Zhao is a full-time researcher in the lab. He is interested in robot learning.',
       image: 'kenan.jpeg',
