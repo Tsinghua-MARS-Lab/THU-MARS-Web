@@ -134,7 +134,7 @@ const main = {
     },
     {
       name: 'Junlin Xie 谢浚霖',
-      website: '',
+      website: 'https://github.com/PommesPeter',
       content: 'Junlin Xie is a co-advised PhD student starting from 2026, working on robot learning.',
       image: 'kenan.jpeg',
     },
