@@ -183,6 +183,12 @@ const main = {
       content: 'Qiao Sun is a full-time researcher in the lab. He is interested in autonomous driving.',
       image: 'qiaosun.png',
     },
+    {
+      name: 'Hongyu Zhao',
+      website: '',
+      content: 'Hongyu Zhao is a full-time researcher in the lab. He is interested in robot learning.',
+      image: 'kenan.jpeg',
+    },
   ],
 
   alumni: [
